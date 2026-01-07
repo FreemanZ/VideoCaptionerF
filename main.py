@@ -3,7 +3,7 @@ Copyright (c) 2024-2025 [VideoCaptioner]
 All rights reserved.
 
 Original Author: Weifeng (https://github.com/WEIFENG2333)
-Forked and Enhanced by: [Your Name] (https://github.com/[YourUsername])
+Forked and Enhanced by: FreemanZ (https://github.com/FreemanZ)
 
 This is a fork of VideoCaptioner with additional features including Ollama support.
 """

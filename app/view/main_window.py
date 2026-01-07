@@ -1,4 +1,4 @@
-﻿import os
+import os
 
 import psutil
 from PyQt5.QtCore import QSize, QThread, QUrl
@@ -121,7 +121,7 @@ class MainWindow(FluentWindow):
                 "原项目由 Weifeng 在课余时间独立开发完成。\n\n"
                 "本 Fork 新增了 Ollama 本地语音转录支持等功能。\n\n"
                 "原项目: https://github.com/WEIFENG2333/VideoCaptioner\n"
-                "Fork 项目: https://github.com/Freemanz/VideoCaptionerF"
+                "Fork 项目: https://github.com/FreemanZ/VideoCaptionerF"
             ),
             self,
         )

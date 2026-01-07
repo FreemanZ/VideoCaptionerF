@@ -1,4 +1,4 @@
-﻿import logging
+import logging
 import os
 from pathlib import Path
 
@@ -12,10 +12,10 @@ ORIGINAL_AUTHOR = "Weifeng"
 ORIGINAL_REPO_URL = "https://github.com/WEIFENG2333/VideoCaptioner"
 
 # Fork repository
-HELP_URL = "https://github.com/Freemanz/VideoCaptionerF"
-GITHUB_REPO_URL = "https://github.com/Freemanz/VideoCaptionerF"
-RELEASE_URL = "https://github.com/Freemanz/VideoCaptionerF/releases/latest"
-FEEDBACK_URL = "https://github.com/Freemanz/VideoCaptionerF/issues"
+HELP_URL = "https://github.com/FreemanZ/VideoCaptionerF"
+GITHUB_REPO_URL = "https://github.com/FreemanZ/VideoCaptionerF"
+RELEASE_URL = "https://github.com/FreemanZ/VideoCaptionerF/releases/latest"
+FEEDBACK_URL = "https://github.com/FreemanZ/VideoCaptionerF/issues"
 
 # 路径
 ROOT_PATH = Path(__file__).parent.parent
