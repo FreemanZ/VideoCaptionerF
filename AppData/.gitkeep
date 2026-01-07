@@ -1,0 +1,2 @@
+# This file ensures the AppData directory is tracked by Git
+# Actual cache, logs, and models are ignored via .gitignore

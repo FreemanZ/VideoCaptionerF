@@ -1,64 +1,59 @@
-# win 二进制文件资源目录
-/resource/bin/
-!/resource/bin/bin_environment.txt
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
 
-# 开发环境
-.idea/
-*.pyc
-*/__pycache__/
-*.env
-*.env.local
-*.env.*.local
-.env.test
-**/.env
-**/.env.local
+# Virtual Environment
 venv/
-.venv/
+ENV/
+env/
+.venv
 
-# 系统文件
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
 .DS_Store
 
-# 测试和脚本
-/test/
-/release/
-/my_content/
-
-# 媒体文件
-*.srt
-*.mp4
-*.exe
-
-# 应用数据
-/AppData/
-**/settings.json
-!**/settings.json.example
-/output/
-/work-dir/
-.vscode/
-.claude/
-
-# 敏感文件
-cookies.txt
-**/cookies.txt
-*.key
-*.pem
-*.p12
-*.pfx
-*secret*
-*credential*
-
-# 测试相关
-.pytest_cache/
-.coverage
-htmlcov/
+# Project specific
+AppData/cache/
+AppData/logs/
+AppData/models/
+AppData/settings.json
+work-dir/
 *.log
+*.db
+*.sqlite
 
-# 项目文档
-CLAUDE.md
+# Keep AppData directory structure but ignore contents
+!AppData/.gitkeep
 
-# Node.js 和 VitePress
-node_modules/
-docs/.vitepress/cache/
-docs/.vitepress/dist/
-/package-lock.json
-!docs/package-lock.json
+# Build
+*.exe
+*.pyd
+*.dll
+*.so
+
+# OS
+Thumbs.db
+.DS_Store

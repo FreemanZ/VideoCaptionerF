@@ -115,6 +115,7 @@ class TranscribeModelEnum(Enum):
     WHISPER_API = "Whisper [API] ✨"
     FASTER_WHISPER = "FasterWhisper ✨"
     WHISPER_CPP = "WhisperCpp"
+    OLLAMA = "Ollama ✨"
 
 
 class TranslatorServiceEnum(Enum):
@@ -504,6 +505,11 @@ class TranscribeConfig:
     faster_whisper_ff_mdx_kim2: bool = False
     faster_whisper_one_word: bool = True
     faster_whisper_prompt: Optional[str] = None
+    # Ollama 配置
+    ollama_api_base: Optional[str] = None
+    ollama_api_key: Optional[str] = None
+    ollama_model: Optional[str] = None
+    ollama_prompt: Optional[str] = None
 
     def _mask_key(self, key: Optional[str]) -> str:
         """Mask sensitive key for display"""
@@ -545,6 +551,13 @@ class TranscribeConfig:
             lines.append(
                 f"Model: {self.whisper_model.value if self.whisper_model else 'None'}"
             )
+
+        elif self.transcribe_model == TranscribeModelEnum.OLLAMA:
+            lines.append(f"API Base: {self.ollama_api_base}")
+            lines.append(f"API Key: {self._mask_key(self.ollama_api_key)}")
+            lines.append(f"Model: {self.ollama_model}")
+            if self.ollama_prompt:
+                lines.append(f"Prompt: {self.ollama_prompt[:30]}...")
 
         lines.append("=" * 42)
         return "\n".join(lines)

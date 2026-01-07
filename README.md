@@ -1,14 +1,27 @@
 <div align="center">
-  <img src="./legacy-docs/images/logo.png"alt="VideoCaptioner Logo" width="100">
+  <img src="./legacy-docs/images/logo.png"alt="VideoCaptionerF Logo" width="100">
   <p>卡卡字幕助手</p>
-  <h1>VideoCaptioner</h1>
+  <h1>VideoCaptionerF</h1>
   <p>一款基于大语言模型(LLM)的视频字幕处理助手，支持语音识别、字幕断句、优化、翻译全流程处理</p>
 
 简体中文 / [正體中文](./legacy-docs/README_TW.md) / [English](./legacy-docs/README_EN.md) / [日本語](./legacy-docs/README_JA.md)
 
-📚 **[在线文档](https://weifeng2333.github.io/VideoCaptioner/)** | 🚀 **[快速开始](https://weifeng2333.github.io/VideoCaptioner/guide/getting-started)** | ⚙️ **[配置指南](https://weifeng2333.github.io/VideoCaptioner/config/llm)**
-
 </div>
+
+## 📌 关于此 Fork
+
+**VideoCaptionerF** 是基于 [VideoCaptioner](https://github.com/WEIFENG2333/VideoCaptioner) 的增强版本。
+
+### 新增功能
+- ✨ **Ollama 本地语音转录支持** - 支持使用本地 Ollama 进行语音识别
+- 🔧 **改进的环境设置脚本** - 更完善的自动化环境配置
+- 📦 **优化的依赖管理** - 更好的依赖检查和安装流程
+
+### 致谢
+- **原作者**: [Weifeng](https://github.com/WEIFENG2333) - 感谢创建了优秀的 VideoCaptioner 项目
+- **原项目**: [VideoCaptioner](https://github.com/WEIFENG2333/VideoCaptioner)
+
+---
 
 ## 项目介绍
 

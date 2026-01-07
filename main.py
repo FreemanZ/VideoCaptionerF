@@ -1,8 +1,11 @@
 """
-Copyright (c) 2024 [VideoCaptioner]
+Copyright (c) 2024-2025 [VideoCaptioner]
 All rights reserved.
 
-Author: Weifeng
+Original Author: Weifeng (https://github.com/WEIFENG2333)
+Forked and Enhanced by: [Your Name] (https://github.com/[YourUsername])
+
+This is a fork of VideoCaptioner with additional features including Ollama support.
 """
 
 import os

@@ -191,7 +191,7 @@ class TaskCreationInterface(QWidget):
 
         # 添加版权信息标签
         self.info_label = BodyLabel(
-            self.tr(f"©VideoCaptioner {VERSION} • By Weifeng"), self
+            self.tr(f"©VideoCaptionerF {VERSION} • Original by Weifeng • Enhanced by Contributors"), self
         )
         self.info_label.setAlignment(Qt.AlignCenter)  # type: ignore
         self.info_label.setStyleSheet("font-size: 12px; color: #888888;")
@@ -375,6 +375,7 @@ class TaskCreationInterface(QWidget):
             TranscribeModelEnum.WHISPER_CPP,
             TranscribeModelEnum.WHISPER_API,
             TranscribeModelEnum.FASTER_WHISPER,
+            TranscribeModelEnum.OLLAMA,
         ]
         if need_language_settings and not self.show_language_settings():
             return

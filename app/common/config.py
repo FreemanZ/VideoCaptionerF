@@ -220,6 +220,14 @@ class Config(QConfig):
     whisper_api_model = OptionsConfigItem("WhisperAPI", "WhisperApiModel", "")
     whisper_api_prompt = ConfigItem("WhisperAPI", "WhisperApiPrompt", "")
 
+    # ------------------- Ollama 转录配置 -------------------
+    ollama_transcribe_base = ConfigItem(
+        "OllamaTranscribe", "OllamaTranscribeBase", "http://localhost:11434/v1"
+    )
+    ollama_transcribe_key = ConfigItem("OllamaTranscribe", "OllamaTranscribeKey", "ollama")
+    ollama_transcribe_model = ConfigItem("OllamaTranscribe", "OllamaTranscribeModel", "whisper")
+    ollama_transcribe_prompt = ConfigItem("OllamaTranscribe", "OllamaTranscribePrompt", "")
+
     # ------------------- 字幕配置 -------------------
     need_optimize = ConfigItem("Subtitle", "NeedOptimize", False, BoolValidator())
     need_translate = ConfigItem("Subtitle", "NeedTranslate", False, BoolValidator())

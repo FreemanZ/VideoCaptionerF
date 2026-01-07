@@ -1,16 +1,21 @@
-import logging
+﻿import logging
 import os
 from pathlib import Path
 
-VERSION = "v1.4.0"
+VERSION = "v0.1.0"
 YEAR = 2025
-APP_NAME = "VideoCaptioner"
-AUTHOR = "Weifeng"
+APP_NAME = "VideoCaptionerF"
+AUTHOR = "Weifeng & Contributors"
+ORIGINAL_AUTHOR = "Weifeng"
 
-HELP_URL = "https://github.com/WEIFENG2333/VideoCaptioner"
-GITHUB_REPO_URL = "https://github.com/WEIFENG2333/VideoCaptioner"
-RELEASE_URL = "https://github.com/WEIFENG2333/VideoCaptioner/releases/latest"
-FEEDBACK_URL = "https://github.com/WEIFENG2333/VideoCaptioner/issues"
+# Original repository
+ORIGINAL_REPO_URL = "https://github.com/WEIFENG2333/VideoCaptioner"
+
+# Fork repository
+HELP_URL = "https://github.com/Freemanz/VideoCaptionerF"
+GITHUB_REPO_URL = "https://github.com/Freemanz/VideoCaptionerF"
+RELEASE_URL = "https://github.com/Freemanz/VideoCaptionerF/releases/latest"
+FEEDBACK_URL = "https://github.com/Freemanz/VideoCaptionerF/issues"
 
 # 路径
 ROOT_PATH = Path(__file__).parent.parent

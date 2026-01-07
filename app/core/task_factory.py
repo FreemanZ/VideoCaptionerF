@@ -80,6 +80,11 @@ class TaskFactory:
             faster_whisper_ff_mdx_kim2=cfg.faster_whisper_ff_mdx_kim2.value,
             faster_whisper_one_word=cfg.faster_whisper_one_word.value,
             faster_whisper_prompt=cfg.faster_whisper_prompt.value,
+            # Ollama 配置
+            ollama_api_base=cfg.ollama_transcribe_base.value,
+            ollama_api_key=cfg.ollama_transcribe_key.value,
+            ollama_model=cfg.ollama_transcribe_model.value,
+            ollama_prompt=cfg.ollama_transcribe_prompt.value,
         )
 
         return TranscribeTask(

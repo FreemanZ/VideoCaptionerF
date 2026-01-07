@@ -1,4 +1,4 @@
-import os
+﻿import os
 
 import psutil
 from PyQt5.QtCore import QSize, QThread, QUrl
@@ -117,7 +117,11 @@ class MainWindow(FluentWindow):
         w = MessageBox(
             self.tr("GitHub信息"),
             self.tr(
-                "VideoCaptioner 由本人在课余时间独立开发完成，目前托管在GitHub上，欢迎Star和Fork。项目诚然还有很多地方需要完善，遇到软件的问题或者BUG欢迎提交Issue。\n\n https://github.com/WEIFENG2333/VideoCaptioner"
+                "VideoCaptionerF 是基于 VideoCaptioner 的增强版本。\n\n"
+                "原项目由 Weifeng 在课余时间独立开发完成。\n\n"
+                "本 Fork 新增了 Ollama 本地语音转录支持等功能。\n\n"
+                "原项目: https://github.com/WEIFENG2333/VideoCaptioner\n"
+                "Fork 项目: https://github.com/Freemanz/VideoCaptionerF"
             ),
             self,
         )
