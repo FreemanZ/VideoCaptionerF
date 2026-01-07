@@ -1,4 +1,4 @@
-import os
+﻿import os
 
 import psutil
 from PyQt5.QtCore import QSize, QThread, QUrl
